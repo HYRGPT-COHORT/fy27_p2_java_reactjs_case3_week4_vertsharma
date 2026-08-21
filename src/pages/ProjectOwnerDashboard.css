@@ -1,0 +1,758 @@
+.dashboard-page {
+    min-height: 100vh;
+    display: flex;
+    background: #f1f5f9;
+    color: #172033;
+}
+
+.dashboard-sidebar {
+    width: 252px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 28px 18px 20px;
+    background: #132945;
+    color: #ffffff;
+}
+
+.profile-section {
+    padding: 4px 10px 24px;
+    text-align: center;
+    border-bottom: 1px solid
+        rgba(255, 255, 255, 0.14);
+}
+
+.profile-image {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #f0a45b;
+    color: #12233f;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.profile-section h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.profile-email {
+    margin: 6px 0 10px;
+    overflow-wrap: anywhere;
+    color: #aebbd0;
+    font-size: 12px;
+}
+
+.profile-role {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #d9e4f5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.sidebar-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 22px 0;
+}
+
+.stat-box {
+    padding: 12px 6px;
+    border: 1px solid
+        rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-box strong,
+.stat-box span {
+    display: block;
+}
+
+.stat-box strong {
+    color: #f0a45b;
+    font-size: 21px;
+}
+
+.stat-box span {
+    margin-top: 4px;
+    color: #aebbd0;
+    font-size: 11px;
+}
+
+.sidebar-navigation {
+    display: grid;
+    gap: 7px;
+}
+
+.nav-item,
+.logout-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 12px;
+    background: transparent;
+    color: #c7d3e5;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.nav-item span {
+    display: inline-block;
+    width: 26px;
+    color: #f0a45b;
+    font-size: 17px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #20385d;
+    color: #ffffff;
+}
+
+.logout-button {
+    margin-top: auto;
+    color: #f7c0ae;
+    text-align: center;
+}
+
+.logout-button:hover {
+    background: rgba(210, 80, 66, 0.18);
+}
+
+.dashboard-main {
+    min-width: 0;
+    flex: 1;
+}
+
+.dashboard-header {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 16px 42px;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dashboard-issue-search {
+    width: min(100%, 460px);
+}
+
+.dashboard-issue-search label {
+    display: block;
+    margin-bottom: 6px;
+    color: #526177;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.dashboard-issue-search > div {
+    position: relative;
+}
+
+.dashboard-issue-search input {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 40px 9px 12px;
+    border: 1px solid #ccd6e3;
+    border-radius: 7px;
+    outline: 0;
+    background: #f8fafc;
+    color: #172033;
+}
+
+.dashboard-issue-search input:focus {
+    border-color: #4d78b8;
+    box-shadow: 0 0 0 3px rgba(77, 120, 184, 0.13);
+}
+
+.dashboard-issue-search input:disabled {
+    background: #edf1f6;
+    color: #8996a8;
+    cursor: wait;
+}
+
+.dashboard-issue-search button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    background: transparent;
+    color: #718096;
+    font-size: 21px;
+}
+
+.dashboard-issue-search button:hover {
+    color: #263957;
+}
+
+.application-title {
+    color: #56657b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.page-context {
+    color: #718096;
+    font-size: 13px;
+}
+
+.dashboard-content {
+    width: 100%;
+    max-width: 1180px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 42px;
+}
+
+.content-heading {
+    margin-bottom: 28px;
+}
+
+.content-heading h1 {
+    margin: 0 0 8px;
+    color: #1e3152;
+    font-size: 24px;
+    letter-spacing: 0.06em;
+}
+
+.dashboard-eyebrow {
+    margin: 0 0 8px;
+    color: #d97d32;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.dashboard-intro {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+.project-count {
+    margin: 14px 0 0;
+    color: #56657b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.dashboard-message {
+    display: grid;
+    min-height: 180px;
+    place-items: center;
+    padding: 32px 24px;
+    border: 1px dashed #bdc9d9;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #56657b;
+    text-align: center;
+}
+
+.server-error {
+    padding: 16px 18px;
+    border: 1px solid #e3a59d;
+    border-radius: 8px;
+    background: #fff3f1;
+    color: #a33b2e;
+    font-size: 14px;
+}
+
+.no-projects {
+    min-height: 390px;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 12px;
+    padding: 48px 24px;
+    border: 1px dashed #bdc9d9;
+    border-radius: 12px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.no-projects h2 {
+    margin: 0;
+    color: #263957;
+    font-size: 21px;
+}
+
+.no-projects p {
+    margin: 0;
+    color: #718096;
+}
+
+.no-projects::before {
+    content: '+';
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff2e5;
+    color: #d97d32;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.no-projects button {
+    margin-top: 8px;
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 18px;
+    background: #d97d32;
+    color: #ffffff;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.no-projects button:hover {
+    background: #bd6825;
+}
+
+.project-owner-dashboard
+    .dashboard-project-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+    gap: 24px;
+    width: 100%;
+}
+
+.project-owner-dashboard
+    .dashboard-project-card {
+    display: block;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 4px 14px
+        rgba(18, 35, 63, 0.06);
+}
+
+.project-owner-dashboard
+    .project-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.project-owner-dashboard
+    .project-card-header h2 {
+    margin: 4px 0 0;
+    color: #1e3152;
+    font-size: 18px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.project-owner-dashboard .project-card-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.project-owner-dashboard .project-card-controls > div {
+    display: flex;
+    gap: 6px;
+}
+
+.project-owner-dashboard .project-card-controls button {
+    min-height: 30px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 5px 9px;
+    background: #ffffff;
+    color: #31588e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.project-owner-dashboard .project-card-controls button:hover:not(:disabled) {
+    border-color: #8da5c5;
+    background: #f4f7fb;
+}
+
+.project-owner-dashboard .project-card-controls .delete-project-button {
+    color: #ad3e34;
+}
+
+.project-owner-dashboard .project-card-controls button:disabled {
+    border-color: #e2e8f0;
+    color: #a0aec0;
+    cursor: not-allowed;
+}
+
+.project-owner-dashboard
+    .project-label {
+    margin: 0;
+    color: #d97d32;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.project-owner-dashboard
+    .project-status {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #eaf5d6;
+    color: #527b16;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.project-owner-dashboard
+    .project-description {
+    min-height: 48px;
+    margin: 0 0 24px;
+    color: #56657b;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.project-owner-dashboard
+    .project-details {
+    display: grid;
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.project-owner-dashboard
+    .project-details div {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.project-owner-dashboard
+    .project-details span {
+    color: #718096;
+    font-size: 11px;
+}
+
+.project-owner-dashboard
+    .project-details strong {
+    color: #263957;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.project-owner-dashboard .project-issues {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.project-owner-dashboard .project-issues-heading,
+.project-owner-dashboard .project-issue-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.project-owner-dashboard .project-issues-heading {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-owner-dashboard .project-issues-heading strong {
+    color: #263957;
+}
+
+.project-owner-dashboard .project-assignees {
+    margin: 10px 0 0;
+    color: #263957;
+    font-size: 12px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.project-owner-dashboard .project-assignees span {
+    margin-right: 6px;
+    color: #718096;
+    font-weight: 700;
+}
+
+.project-owner-dashboard .project-issue-list {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.project-owner-dashboard .project-issue-row {
+    padding: 10px 0;
+    border-top: 1px solid #edf1f6;
+}
+
+.project-owner-dashboard .project-issue-row > div:first-child {
+    min-width: 0;
+}
+
+.project-owner-dashboard .project-issue-row strong,
+.project-owner-dashboard .project-issue-row span {
+    display: block;
+}
+
+.project-owner-dashboard .project-issue-row strong {
+    color: #263957;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.project-owner-dashboard .project-issue-row span {
+    margin-top: 3px;
+    color: #718096;
+    font-size: 11px;
+}
+
+.project-owner-dashboard .project-issue-actions {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 6px;
+}
+
+.project-owner-dashboard .project-issue-actions button {
+    min-height: 32px;
+    padding: 6px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #31588e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-owner-dashboard .project-issue-actions button:hover {
+    border-color: #8da5c5;
+    background: #f4f7fb;
+}
+
+.project-owner-dashboard
+    .project-card-action {
+    width: 100%;
+    margin-top: 20px;
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 14px;
+    background: #d97d32;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.project-owner-dashboard
+    .project-card-action:hover {
+    background: #bd6825;
+}
+
+.project-owner-dashboard
+    .project-card-action:focus-visible {
+    outline: 3px solid
+        rgba(240, 164, 91, 0.45);
+    outline-offset: 2px;
+}
+
+.project-delete-backdrop {
+    position: fixed;
+    z-index: 20;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(18, 35, 63, 0.42);
+}
+
+.project-delete-dialog {
+    width: min(100%, 420px);
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 20px 48px rgba(18, 35, 63, 0.22);
+}
+
+.project-delete-dialog h2 {
+    margin: 0;
+    color: #1e3152;
+    font-size: 21px;
+}
+
+.project-delete-dialog p {
+    margin: 12px 0 0;
+    color: #56657b;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.project-delete-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.project-delete-actions button {
+    min-height: 40px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 9px 14px;
+    background: #ffffff;
+    color: #526177;
+    font-weight: 700;
+}
+
+.project-delete-actions .confirm-delete-button {
+    border-color: #c44b40;
+    background: #c44b40;
+    color: #ffffff;
+}
+
+.project-delete-actions .confirm-delete-button:hover:not(:disabled) {
+    border-color: #a93b32;
+    background: #a93b32;
+}
+
+@media (max-width: 760px) {
+    .dashboard-page {
+        display: block;
+    }
+
+    .dashboard-sidebar {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 18px;
+    }
+
+    .profile-section {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 12px;
+        align-items: center;
+        text-align: left;
+    }
+
+    .profile-image {
+        grid-row: span 3;
+        margin: 0;
+    }
+
+    .profile-email {
+        margin: 3px 0 6px;
+    }
+
+    .sidebar-stats {
+        padding: 14px 0;
+    }
+
+    .sidebar-navigation {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-item {
+        padding: 10px 6px;
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .nav-item span {
+        display: block;
+        width: auto;
+    }
+
+    .logout-button {
+        margin-top: 12px;
+    }
+
+    .dashboard-header,
+    .dashboard-content {
+        padding: 24px 18px;
+    }
+
+    .dashboard-header {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .dashboard-issue-search {
+        width: 100%;
+    }
+
+    .application-title {
+        font-size: 12px;
+    }
+
+    .project-owner-dashboard
+        .dashboard-project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-owner-dashboard
+        .project-card-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .project-owner-dashboard .project-card-controls {
+        justify-content: flex-start;
+    }
+
+    .project-owner-dashboard
+        .project-details {
+        grid-template-columns: 1fr;
+    }
+
+    .project-owner-dashboard .project-issue-row {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .project-delete-actions {
+        flex-direction: column-reverse;
+    }
+
+    .project-delete-actions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,198 @@
+.create-issue-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+.create-issue-page .dashboard-content {
+    padding-top: 34px;
+}
+
+.create-issue-card {
+    width: min(100%, 980px);
+    margin: 0 auto;
+    padding: 36px 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 10px 28px rgba(18, 35, 63, 0.08);
+}
+
+.create-issue-header {
+    margin-bottom: 30px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.create-issue-header .eyebrow {
+    margin: 0 0 8px;
+    color: #d97d32;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.create-issue-header h1 {
+    margin: 0;
+    color: #1e3152;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+}
+
+.create-issue-header p:last-child {
+    margin: 8px 0 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+.issue-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+}
+
+.create-issue-card .form-group {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.create-issue-card .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263957;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.create-issue-card .form-group input,
+.create-issue-card .form-group select,
+.create-issue-card .form-group textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #ccd6e3;
+    border-radius: 7px;
+    outline: 0;
+    background: #ffffff;
+    color: #172033;
+}
+
+.create-issue-card .form-group textarea {
+    min-height: 126px;
+    resize: vertical;
+}
+
+.create-issue-card .form-group input:focus,
+.create-issue-card .form-group select:focus,
+.create-issue-card .form-group textarea:focus {
+    border-color: #4d78b8;
+    box-shadow: 0 0 0 3px rgba(77, 120, 184, 0.13);
+}
+
+.create-issue-card .form-group input:disabled,
+.create-issue-card .form-group select:disabled,
+.create-issue-card .form-group textarea:disabled {
+    background: #f1f4f8;
+    cursor: not-allowed;
+}
+
+.create-issue-card .field-error {
+    margin: 7px 0 0;
+    color: #b5473d;
+    font-size: 12px;
+}
+
+.create-issue-card .server-error {
+    margin: 2px 0 20px;
+    padding: 12px 14px;
+    border: 1px solid #efc5be;
+    border-radius: 7px;
+    background: #fff3f0;
+    color: #9f3b32;
+    font-size: 13px;
+}
+
+.create-issue-card .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 8px;
+    padding-top: 22px;
+    border-top: 1px solid #e5eaf1;
+}
+
+.create-issue-card .cancel-button,
+.create-issue-card .create-button {
+    min-width: 128px;
+    min-height: 42px;
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-weight: 700;
+}
+
+.create-issue-card .cancel-button {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #526177;
+}
+
+.create-issue-card .cancel-button:hover:not(:disabled) {
+    background: #f5f7fa;
+}
+
+.create-issue-card .create-button {
+    border: 1px solid #d97d32;
+    background: #d97d32;
+    color: #ffffff;
+}
+
+.create-issue-card .create-button:hover:not(:disabled) {
+    border-color: #bd6825;
+    background: #bd6825;
+}
+
+.create-issue-card .cancel-button:disabled,
+.create-issue-card .create-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.page-context {
+    color: #718096;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+@media (max-width: 760px) {
+    .create-issue-page .dashboard-content {
+        padding: 24px 18px;
+    }
+
+    .create-issue-card {
+        padding: 28px 22px;
+    }
+
+    .create-issue-header h1 {
+        font-size: 24px;
+    }
+
+    .issue-form-grid {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+
+    .create-issue-card .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .create-issue-card .cancel-button,
+    .create-issue-card .create-button {
+        width: 100%;
+    }
+
+    .page-context {
+        display: none;
+    }
+}
